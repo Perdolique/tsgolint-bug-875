@@ -1,0 +1,12 @@
+{
+  "name": "oxlint-tsgolint-issue-875",
+  "scripts": {
+    "lint": "oxlint"
+  },
+  "packageManager": "pnpm@10.25.0",
+  "dependencies": {
+    "h3": "1.15.11",
+    "oxlint": "1.60.0",
+    "oxlint-tsgolint": "0.21.1"
+  }
+}
